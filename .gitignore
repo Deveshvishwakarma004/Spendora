@@ -1,0 +1,17 @@
+# Java
+target/
+*.log
+
+# IntelliJ
+.idea
+*.iml
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
